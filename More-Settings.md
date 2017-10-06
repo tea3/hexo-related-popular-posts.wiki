@@ -1,3 +1,4 @@
+
 If you want to make more detailed settings, please see below.
 
 - [Hepler](#hepler)
@@ -258,7 +259,7 @@ hexo.extend.helper.register('htmlGenerator', function(args){
 
 ## Visitor Counter
 
-This plugin can get Page Views information on posts. please set the `pvMeasurementsStartDate` option. Also , Visitor Counter need [Google Analytics API](https://github.com/tea3/hexo-related-popular-posts#popular-posts) .
+This plugin can get Page Views information on posts. please set the `pvMeasurementsStartDate` option. Also , Visitor Counter need [Google Analytics API](#popular-posts) .
 
 First , please edit your config file `_config.yml`.
 
@@ -287,7 +288,7 @@ Second , add the following `popular_posts_pv()` helper tag in template file for 
 
 ## Ranking Sheet
 
-This plugin can make Page Views Ranking Sheet. If you want to use , please set the `rankingSheet` option. Ranking Sheet need [Google Analytics API](https://github.com/tea3/hexo-related-popular-posts#popular-posts) .
+This plugin can make Page Views Ranking Sheet. If you want to use , please set the `rankingSheet` option. Ranking Sheet need [Google Analytics API](#popular-posts) .
 
 ``` yaml
 popularPosts:
