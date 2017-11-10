@@ -26,6 +26,7 @@ If you want to make more detailed settings, please see below.
 | isImage| visible the image | `false` |
 | isExcerpt| visible the excerpt | `false` |
 | PPCategoryFilter | Option to fix category on Popular Posts | `undefined` |
+| PPTagFilter | Option to fix tag on Popular Posts | `undefined` |
 
 ### Helper's Option Examples
 
