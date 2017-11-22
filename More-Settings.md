@@ -274,7 +274,7 @@ popularPosts:
     viewId: 12345678
     dateRange: 30
     expiresDate: 10
-    pvMeasurementsStartDate: 2015/11/01
+    pvMeasurementsStartDate: 2017/01/01
 ```
 
 Second , add the following `popular_posts_pv()` helper tag in template file for article. please edit `themes/(your-theme)/layout/_partial/your_article_template.ejs` . 
@@ -283,6 +283,40 @@ Second , add the following `popular_posts_pv()` helper tag in template file for 
     This post's Visitor Counts is 
     <%- popular_posts_pv() %> 
     views.
+```
+
+To display it in detail, for example write the following code.
+
+``` ejs
+<!-- hexo's local server only -->
+<% if( !cache ){ %>
+	<p>
+		<%
+		    // Page views
+			var pageViews = Number(popular_posts_pv());
+			
+			// Number of milliseconds since posting date.
+			var ndt = new Date().getTime();
+			var pdt = post.date._i.getTime();
+			var pvmd = new Date( 2017 , 0 , 1 ).getTime();
+			
+			// Adopt pvMeasurementsStartDate option
+			if( pdt < pvmd ){
+				pdt = pvmd;
+			}
+			
+			// Number of date since posting date.
+			var past_date = Math.floor((ndt - pdt)/1000/60/60/24);
+			
+			// Average number of views per day.
+			var avgPV = Math.floor(pageViews / past_date * 100)/100;
+		%>
+
+                <!-- need to use fontawesome icon -->
+		<span class="fa fa-fw fa-eye"></span><%- pageViews %> total views
+		&nbsp;( <%- avgPV %> views/day )
+	</p>
+<% } %>
 ```
 
 ---
