@@ -312,8 +312,8 @@ To display it in detail, for example write the following code.
 			var avgPV = Math.floor(pageViews / past_date * 100)/100;
 		%>
 
-                <!-- need to use fontawesome icon -->
-		<span class="fa fa-fw fa-eye"></span><%- pageViews %> total views
+                <!-- display total views and average views. -->
+		<%- pageViews %> total views
 		&nbsp;( <%- avgPV %> views/day )
 	</p>
 <% } %>
