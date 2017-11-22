@@ -293,7 +293,7 @@ To display it in detail, for example write the following code.
   <p>
     <%
       // Page views
-	  var pageViews = Number(popular_posts_pv());
+      var pageViews = Number(popular_posts_pv());
 
       // Number of milliseconds since posting date.
       var ndt = new Date().getTime();
