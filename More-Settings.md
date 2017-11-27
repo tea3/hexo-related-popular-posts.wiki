@@ -34,7 +34,7 @@ If you want to make more detailed settings, please see below.
 
 ``` ejs
   <%-
-    popular_posts_json({ maxCount: 5 , ulClass: 'popular-posts' , PPMixingRate: 0.0 , isImage: true})
+    popular_posts_json({ maxCount: 5 , ulClass: 'popular-posts' , PPMixingRate: 0.0 , isImage: true} , post )
   %>
 ```
 
@@ -211,7 +211,7 @@ First , please edit `themes/(your-theme)/layout/_partial/your_article_template.e
 ``` ejs
 <%-
     htmlGenerator( 
-        popular_posts_json({ maxCount: 5 , ulClass: 'popular-posts' , PPMixingRate: 0.0 , isDate: true , isImage: true , isExcerpt: true})
+        popular_posts_json({ maxCount: 5 , ulClass: 'popular-posts' , PPMixingRate: 0.0 , isDate: true , isImage: true , isExcerpt: true} , post )
     )
 %>
 ```
@@ -281,7 +281,7 @@ Second , add the following `popular_posts_pv()` helper tag in template file for 
 
 ``` ejs
     This post's Visitor Counts is 
-    <%- popular_posts_pv() %> 
+    <%- popular_posts_pv(post) %> 
     views.
 ```
 
@@ -293,7 +293,7 @@ To display it in detail, for example write the following code.
   <p>
     <%
       // Page views
-      var pageViews = Number(popular_posts_pv());
+      var pageViews = Number(popular_posts_pv( post ));
 
       // Number of milliseconds since posting date.
       var ndt = new Date().getTime();
