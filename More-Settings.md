@@ -28,6 +28,9 @@ If you want to make more detailed settings, please see below.
 | PPCategoryFilter | Option to fix category on Popular Posts | `undefined` |
 | PPTagFilter | Option to fix tag on Popular Posts | `undefined` |
 
+Please see [issue#13](https://github.com/tea3/hexo-related-popular-posts/issues/13) when specifying frontmatter with markdown.
+
+
 ### Helper's Option Examples
 
 1. Related Articles will generate 5 posts. Also, Image of Articles generate .
