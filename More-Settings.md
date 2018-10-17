@@ -219,7 +219,8 @@ First , please edit `themes/(your-theme)/layout/_partial/your_article_template.e
 %>
 ```
 
-Second , please edit `themes/(your-theme)/scripts/your_scripts.js` .
+Second , please edit `themes/(your-theme)/scripts/your_scripts.js`. Also, Please see [issue#13](https://github.com/tea3/hexo-related-popular-posts/issues/13) when specifying frontmatter with markdown.
+
 
 ``` javascript
 // Examples of helper
